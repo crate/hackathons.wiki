@@ -4,6 +4,6 @@ The roots of our team go back to the times when we were part of the Plone commun
 
 ![Frau Holle](https://raw.githubusercontent.com/crate/hackathons/master/1404_mountain-hackathon/0_cover.png)
 
-## Mountain Hackathon, April 9-11
+## [Mountain Hackathon, April 9-11](MountainHackathon1404)
 
 The first Crate Hackathon will be hosted at Leo's Hütte in Schwarzenberg, Austria. Check out the [Mountain Hackathon 2014](MountainHackathon1404) for more details
