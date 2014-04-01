@@ -1,5 +1,8 @@
-We start on April 9th, 9:00 at Leos Hütte 1, Loch 260, 6870 Schwarzenberg.
 (please update wiki yourself, contact jodok@crate.io for write access)
+
+## Time and Location
+
+We start on April 9th, 9:00 at Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Austria. 
 
 ## Topics (add your own!)
 
@@ -17,10 +20,15 @@ Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
 | Christian Lutz     |              |            |              |
 | Jodok Batlogg      | jodok        | jodok      | jodok        |
 
-## Carpooling
+## Travel
 
 Parking space is limited, please share a ride. Potential drivers:
 - Manfred (7)?
 - Bernd (7)?
 - Christian (7)?
 - Jodok (5)?
+
+## Main Contact Points
+
+- Jodok Batlogg, +43 664 9636963, jodok@crate.io
+- Christian Lutz, +43 676 5000 144, christian@crate.io
