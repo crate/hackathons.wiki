@@ -1,1 +1,1 @@
-![Home](https://raw.githubusercontent.com/crate/hackathons/master/1404_mountain-hackathon/1_hut.png)Test
+![Hut](https://raw.githubusercontent.com/crate/hackathons/master/1404_mountain-hackathon/1_hut.png)
