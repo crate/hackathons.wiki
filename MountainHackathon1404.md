@@ -1,11 +1,11 @@
 We start on April 9th, 9:00 at Leos Hütte 1, Loch 260, 6870 Schwarzenberg.
-(please update wiki yourself)
+(please update wiki yourself, contact jodok@crate.io for write access)
 
-## Topics
+## Topics (add your own!)
 
 Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
 
-## Participants
+## Participants (add yourself)
 
 | Name               | github       | irc        | twitter      |
 |--------------------|--------------|------------|--------------|
