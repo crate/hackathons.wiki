@@ -10,8 +10,8 @@ Parking space is limited, please share a ride. Potential drivers:
 
 ## Participants (please update wiki):
 
-| Name               | github       | irc       | twitter       |
------------------------------------------------------------------
+| Name               | github       | irc        | twitter      |
+|--------------------|--------------|------------|--------------|
 | Mathias Fußenegger | mfussenegger | chobojordi | mfussenegger |
 | Sebastian Utz      | seut         | _seut      |              |
 | Matthias Wahl      |              |            |              |
