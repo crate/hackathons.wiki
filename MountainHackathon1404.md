@@ -1,14 +1,11 @@
 We start on April 9th, 9:00 at Leos Hütte 1, Loch 260, 6870 Schwarzenberg.
+(please update wiki yourself)
 
-## Carpooling
+## Topics
 
-Parking space is limited, please share a ride. Potential drivers:
-- Manfred (7)?
-- Bernd (7)?
-- Christian (7)?
-- Jodok (5)?
+Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
 
-## Participants (please update wiki):
+## Participants
 
 | Name               | github       | irc        | twitter      |
 |--------------------|--------------|------------|--------------|
@@ -20,3 +17,10 @@ Parking space is limited, please share a ride. Potential drivers:
 | Christian Lutz     |              |            |              |
 | Jodok Batlogg      | jodok        | jodok      | jodok        |
 
+## Carpooling
+
+Parking space is limited, please share a ride. Potential drivers:
+- Manfred (7)?
+- Bernd (7)?
+- Christian (7)?
+- Jodok (5)?
