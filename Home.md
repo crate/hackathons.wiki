@@ -1,3 +1,7 @@
-# Welcome to the Crate Hackathons wiki!
+# Crate Data Hackathons
 
-The first Hackathon will be hosted at Leo's Hütte in Schwarzenberg, Austria. Check out the [Wiki Page](MountainHackathon1404) for more details
+The roots of our team go back to the times when we were part of the Plone community. There we use to host 1-2 sprints per year (Snowsprint, Mountain Sprint,...). A Sprint is a focused development session lasting anywhere from a day to a week, in which developers pair off together.
+
+![Frau Holle](https://raw.githubusercontent.com/crate/hackathons/master/1404_mountain-hackathon/0_cover.png)
+
+The first Crate Hackathon will be hosted at Leo's Hütte in Schwarzenberg, Austria. Check out the [Wiki Page](MountainHackathon1404) for more details
