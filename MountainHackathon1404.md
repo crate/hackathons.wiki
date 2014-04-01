@@ -2,7 +2,7 @@
 
 ## Time and Location
 
-We start on April 9th, 9:00 at Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Austria. 
+We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Austria](https://goo.gl/maps/RvSHh). 
 
 ## Topics (add your own!)
 
