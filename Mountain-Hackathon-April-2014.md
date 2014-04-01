@@ -1,1 +1,0 @@
-Leo's Hütte 1, Schwarzenberg
