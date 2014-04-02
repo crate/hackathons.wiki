@@ -10,17 +10,18 @@ Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
 
 ## Participants (add yourself)
 
-Nr | Name               | github       | irc          | twitter        |
---:|--------------------|--------------|--------------|----------------|
- 1 | Mathias Fußenegger | mfussenegger | chobojordi   | mfussenegger   |
- 2 | Sebastian Utz      | seut         | _seut        |                |
- 3 | Matthias Wahl      | mfelsche     | matthiaswahl |                |
- 4 | Lukas Ender        |              |              |                |
- 5 | Bernd Dorn         |              |              |                |
- 6 | Christian Lutz     |              |              |                |
- 7 | Jodok Batlogg      | jodok        | jodok        | jodok          |
- 8 | Bernhard Kuzel     | burnes       | burnes       | burnes_ernesto |
- 9 | Bernd Rössl        | quodt        | quodt        | quodt          |
+Nr | Name               | github         | irc          | twitter        |
+--:|--------------------|----------------|--------------|----------------|
+ 1 | Mathias Fußenegger | mfussenegger   | chobojordi   | mfussenegger   |
+ 2 | Sebastian Utz      | seut           | _seut        |                |
+ 3 | Matthias Wahl      | mfelsche       | matthiaswahl |                |
+ 4 | Lukas Ender        |                |              |                |
+ 5 | Bernd Dorn         |                |              |                |
+ 6 | Christian Lutz     |                |              |                |
+ 7 | Jodok Batlogg      | jodok          | jodok        | jodok          |
+ 8 | Bernhard Kuzel     | burnes         | burnes       | burnes_ernesto |
+ 9 | Bernd Rössl        | quodt          | quodt        | quodt          |
+10 | Christian Bader    | christianbader | apfelente    | christianbader |
 
 ## Travel
 
