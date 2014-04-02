@@ -23,7 +23,7 @@ Nr | Name                 | github         | irc          | twitter        |
  9 | Bernd Rössl          | quodt          | quodt        | quodt          |
 10 | Christian Bader      | christianbader | apfelente    | christianbader |
 11 | Philipp Bogensberger | bogensberger   | bogensberger | OnkelBogi      |
-
+12 | Peter Sabaini        | sabaini        | petersabaini | petersabaini   |
 
 ## Travel
 
