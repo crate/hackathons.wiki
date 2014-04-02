@@ -26,6 +26,7 @@ Nr | Name                 | github         | irc          | twitter        |
 10 | Christian Bader      | christianbader | apfelente    | christianbader |
 11 | Philipp Bogensberger | bogensberger   | bogensberger | OnkelBogi      |
 12 | Peter Sabaini        | sabaini        | petersabaini | petersabaini   |
+13 | Christoph Klocker    | vedanova       |              | corck          |
 
 ## Travel
 
