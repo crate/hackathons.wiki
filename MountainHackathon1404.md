@@ -6,7 +6,9 @@ We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Aus
 
 ## Topics (add your own!)
 
-Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
+- C# driver [maurice]
+- Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
+
 
 ## Participants (add yourself)
 
