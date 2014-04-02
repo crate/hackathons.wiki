@@ -30,6 +30,7 @@ Nr | Name                 | github          | irc          | twitter         |
 12 | Peter Sabaini        | sabaini         | petersabaini | petersabaini    |
 13 | Christoph Klocker    | vedanova        |              | corck           |
 14 | Maurice Kowalski     |                 |              | mauricekowalski |
+15 | Manfred Schwendinger | schwendinger    | schwendinger | schwendinger    |
 
 ## Travel
 
