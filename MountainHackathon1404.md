@@ -12,21 +12,22 @@ We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Aus
 
 ## Participants (add yourself)
 
-Nr | Name                 | github         | irc          | twitter        |
---:|----------------------|----------------|--------------|----------------|
- 1 | Mathias Fußenegger   | mfussenegger   | chobojordi   | mfussenegger   |
- 2 | Sebastian Utz        | seut           | _seut        |                |
- 3 | Matthias Wahl        | mfelsche       | matthiaswahl |                |
- 4 | Lukas Ender          |                |              |                |
- 5 | Bernd Dorn           |                |              |                |
- 6 | Christian Lutz       |                |              |                |
- 7 | Jodok Batlogg        | jodok          | jodok        | jodok          |
- 8 | Bernhard Kuzel       | burnes         | burnes       | burnes_ernesto |
- 9 | Bernd Rössl          | quodt          | quodt        | quodt          |
-10 | Christian Bader      | christianbader | apfelente    | christianbader |
-11 | Philipp Bogensberger | bogensberger   | bogensberger | OnkelBogi      |
-12 | Peter Sabaini        | sabaini        | petersabaini | petersabaini   |
-13 | Christoph Klocker    | vedanova       |              | corck          |
+Nr | Name                 | github          | irc          | twitter         |
+--:|----------------------|-----------------|--------------|-----------------|
+ 1 | Mathias Fußenegger   | mfussenegger    | chobojordi   | mfussenegger    |
+ 2 | Sebastian Utz        | seut            | _seut        |                 |
+ 3 | Matthias Wahl        | mfelsche        | matthiaswahl |                 |
+ 4 | Lukas Ender          |                 |              |                 |
+ 5 | Bernd Dorn           |                 |              |                 |
+ 6 | Christian Lutz       |                 |              |                 |
+ 7 | Jodok Batlogg        | jodok           | jodok        | jodok           |
+ 8 | Bernhard Kuzel       | burnes          | burnes       | burnes_ernesto  |
+ 9 | Bernd Rössl          | quodt           | quodt        | quodt           |
+10 | Christian Bader      | christianbader  | apfelente    | christianbader  |
+11 | Philipp Bogensberger | bogensberger    | bogensberger | OnkelBogi       |
+12 | Peter Sabaini        | sabaini         | petersabaini | petersabaini    |
+13 | Christoph Klocker    | vedanova        |              | corck           |
+14 | Maurice Kowalski     |                 |              | mauricekowalski |
 
 ## Travel
 
