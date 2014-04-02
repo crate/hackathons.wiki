@@ -22,7 +22,7 @@ Nr | Name                 | github         | irc          | twitter        |
  8 | Bernhard Kuzel       | burnes         | burnes       | burnes_ernesto |
  9 | Bernd Rössl          | quodt          | quodt        | quodt          |
 10 | Christian Bader      | christianbader | apfelente    | christianbader |
-11 | Philipp Bogenbserger | bogensberger   | bogensberger | OnkelBogi      |
+11 | Philipp Bogensberger | bogensberger   | bogensberger | OnkelBogi      |
 
 
 ## Travel
