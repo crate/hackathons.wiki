@@ -20,6 +20,7 @@ Nr | Name               | github       | irc          | twitter        |
  6 | Christian Lutz     |              |              |                |
  7 | Jodok Batlogg      | jodok        | jodok        | jodok          |
  8 | Bernhard Kuzel     | burnes       | burnes       | burnes_ernesto |
+ 9 | Bernd Rössl        | quodt        | quodt        | quodt          |
 
 ## Travel
 
