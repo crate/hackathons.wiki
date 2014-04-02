@@ -35,7 +35,7 @@ Nr | Name                 | github          | irc          | twitter         |
 ## Travel
 
 Parking space is limited, please share a ride. Potential drivers:
-- Manfred (7)?
+- Manfred (7)
 - Bernd (7)?
 - Christian (7)?
 - Jodok (5)?
