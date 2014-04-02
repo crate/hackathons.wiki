@@ -7,6 +7,7 @@ We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Aus
 ## Topics (add your own!)
 
 - C# driver [maurice]
+- Erlang client + Erlang IRC bot for search, history, stats, (web interface?) as PoC [Matthias]
 - Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
 
 
