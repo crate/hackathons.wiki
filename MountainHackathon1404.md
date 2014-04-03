@@ -31,6 +31,7 @@ Nr | Name                 | github          | irc          | twitter         |
 13 | Christoph Klocker    | vedanova        |              | corck           |
 14 | Maurice Kowalski     |                 |              | mauricekowalski |
 15 | Manfred Schwendinger | schwendinger    | schwendinger | schwendinger    |
+16 | Christian Haudum     | chaudum         | haudum       | chaudum         |
 
 ## Travel
 
