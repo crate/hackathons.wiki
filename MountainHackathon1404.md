@@ -11,7 +11,7 @@ We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Aus
 - Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
 - Update crate in lovely-microblog [bogi]
 - OSX GUI-Client for Crate [bogi]
-
+- Chrome Extension [haudi]
 
 ## Participants (add yourself)
 
