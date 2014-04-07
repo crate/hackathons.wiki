@@ -35,7 +35,7 @@ Nr | Name                 | github          | irc          | twitter         |  
 15 | Maurice Kowalski     |                 |              | mauricekowalski | thursday morning?     |
 16 | Manfred Schwendinger | schwendinger    | schwendinger | schwendinger    |                       |
 17 | Thomas Geiger        |                 |              |                 |                       |
-18 | Stefan Thies         |                 |              |                 | not finally confirmed |
+18 | Stefan Thies         |                 |              |                 |                       |
 19 | Igor                 |                 |              |                 | colleague of stefan   |
 
 ## Travel
