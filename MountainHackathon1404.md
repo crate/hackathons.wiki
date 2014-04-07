@@ -16,29 +16,32 @@ We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Aus
 
 ## Participants (add yourself)
 
-Nr | Name                 | github          | irc          | twitter         |
---:|----------------------|-----------------|--------------|-----------------|
- 1 | Mathias Fußenegger   | mfussenegger    | chobojordi   | mfussenegger    |
- 2 | Sebastian Utz        | seut            | _seut        |                 |
- 3 | Matthias Wahl        | mfelsche        | matthiaswahl |                 |
- 4 | Lukas Ender          |                 |              |                 |
- 5 | Christian Haudum     | chaudum         | haudum       | chaudum         |
- 6 | Bernd Dorn           |                 |              |                 |
- 7 | Christian Lutz       |                 |              |                 |
- 8 | Jodok Batlogg        | jodok           | jodok        | jodok           |
- 9 | Bernhard Kuzel       | burnes          | burnes       | burnes_ernesto  |
-10 | Bernd Rössl          | quodt           | quodt        | quodt           |
-11 | Christian Bader      | christianbader  | apfelente    | christianbader  |
-12 | Philipp Bogensberger | bogensberger    | bogensberger | OnkelBogi       |
-13 | Peter Sabaini        | sabaini         | petersabaini | petersabaini    |
-14 | Christoph Klocker    | vedanova        |              | corck           |
-15 | Maurice Kowalski     |                 |              | mauricekowalski |
-16 | Manfred Schwendinger | schwendinger    | schwendinger | schwendinger    |
+Nr | Name                 | github          | irc          | twitter         |                       |
+--:|----------------------|-----------------|--------------|-----------------|-----------------------|
+ 1 | Mathias Fußenegger   | mfussenegger    | chobojordi   | mfussenegger    |                       |
+ 2 | Sebastian Utz        | seut            | _seut        |                 |                       |
+ 3 | Matthias Wahl        | mfelsche        | matthiaswahl |                 |                       |
+ 4 | Lukas Ender          |                 |              |                 |                       |
+ 5 | Christian Haudum     | chaudum         | haudum       | chaudum         |                       |
+ 6 | Bernd Dorn           |                 |              |                 |                       |
+ 7 | Christian Lutz       |                 |              |                 |                       |
+ 8 | Jodok Batlogg        | jodok           | jodok        | jodok           |                       |
+ 9 | Bernhard Kuzel       | burnes          | burnes       | burnes_ernesto  |                       |
+10 | Bernd Rössl          | quodt           | quodt        | quodt           |                       |
+11 | Christian Bader      | christianbader  | apfelente    | christianbader  |                       |
+12 | Philipp Bogensberger | bogensberger    | bogensberger | OnkelBogi       |                       |
+13 | Peter Sabaini        | sabaini         | petersabaini | petersabaini    |                       |
+14 | Christoph Klocker    | vedanova        |              | corck           |                       |
+15 | Maurice Kowalski     |                 |              | mauricekowalski | thursday morning?     |
+16 | Manfred Schwendinger | schwendinger    | schwendinger | schwendinger    |                       |
+17 | Thomas Geiger        |                 |              |                 |                       |
+18 | Stefan Thies         |                 |              |                 | not finally confirmed |
+19 | Igor                 |                 |              |                 | colleague of stefan   |
 
 ## Travel
 
 Parking space is limited, please share a ride. Potential drivers:
-- Manfred (7)
+- Manfred (7):
 - Bernd (7)?
 - Christian (7)?
 - Jodok (5)?
