@@ -12,6 +12,7 @@ We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Aus
 - Update crate in lovely-microblog [bogi]
 - OSX GUI-Client for Crate [bogi]
 - Chrome Extension [haudi]
+- Ruby driver [Christoph]
 
 ## Participants (add yourself)
 
