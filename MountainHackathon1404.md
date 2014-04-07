@@ -22,18 +22,18 @@ Nr | Name                 | github          | irc          | twitter         |
  2 | Sebastian Utz        | seut            | _seut        |                 |
  3 | Matthias Wahl        | mfelsche        | matthiaswahl |                 |
  4 | Lukas Ender          |                 |              |                 |
- 5 | Bernd Dorn           |                 |              |                 |
- 6 | Christian Lutz       |                 |              |                 |
- 7 | Jodok Batlogg        | jodok           | jodok        | jodok           |
- 8 | Bernhard Kuzel       | burnes          | burnes       | burnes_ernesto  |
- 9 | Bernd Rössl          | quodt           | quodt        | quodt           |
-10 | Christian Bader      | christianbader  | apfelente    | christianbader  |
-11 | Philipp Bogensberger | bogensberger    | bogensberger | OnkelBogi       |
-12 | Peter Sabaini        | sabaini         | petersabaini | petersabaini    |
-13 | Christoph Klocker    | vedanova        |              | corck           |
-14 | Maurice Kowalski     |                 |              | mauricekowalski |
-15 | Manfred Schwendinger | schwendinger    | schwendinger | schwendinger    |
-16 | Christian Haudum     | chaudum         | haudum       | chaudum         |
+ 5 | Christian Haudum     | chaudum         | haudum       | chaudum         |
+ 6 | Bernd Dorn           |                 |              |                 |
+ 7 | Christian Lutz       |                 |              |                 |
+ 8 | Jodok Batlogg        | jodok           | jodok        | jodok           |
+ 9 | Bernhard Kuzel       | burnes          | burnes       | burnes_ernesto  |
+10 | Bernd Rössl          | quodt           | quodt        | quodt           |
+11 | Christian Bader      | christianbader  | apfelente    | christianbader  |
+12 | Philipp Bogensberger | bogensberger    | bogensberger | OnkelBogi       |
+13 | Peter Sabaini        | sabaini         | petersabaini | petersabaini    |
+14 | Christoph Klocker    | vedanova        |              | corck           |
+15 | Maurice Kowalski     |                 |              | mauricekowalski |
+16 | Manfred Schwendinger | schwendinger    | schwendinger | schwendinger    |
 
 ## Travel
 
