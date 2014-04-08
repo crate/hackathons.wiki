@@ -6,7 +6,7 @@ We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Aus
 
 ## What to bring with you
 
-sleeping bag, computer
+sleeping bag, towel, computer
 
 ## Topics (add your own!)
 
@@ -44,7 +44,7 @@ Nr | Name                 | github          | irc          | twitter         |  
 
 ## Travel
 
-Parking space is limited, please share a ride. Potential drivers:
+Parking space is limited, please share a ride. We meet on Wednesday, 8:00 at the Crate Office (Hintere Achmühlerstraße 1) and drive up the mountain.
 - Manfred (7):
 - Bernd (7)?
 - Christian (7)?
