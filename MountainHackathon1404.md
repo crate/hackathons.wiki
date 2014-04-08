@@ -18,6 +18,7 @@ sleeping bag, towel, computer
 - Chrome Extension [haudi]
 - Ruby driver [Christoph]
 - plugin mechanism for UDFs (in Jython?!) [jordi]
+- data heat maps [dobe]
 
 ## Participants (add yourself)
 
@@ -47,7 +48,7 @@ Nr | Name                 | github          | irc          | twitter         |  
 
 Parking space is limited, please share a ride. We meet on Wednesday, 8:00 at the Crate Office (Hintere Achmühlerstraße 1) and drive up the mountain.
 - Manfred (7):
-- Bernd (7)?
+- Bernd (5)?
 - Christian (7)?
 - Jodok (5)?
 
