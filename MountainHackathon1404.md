@@ -18,7 +18,7 @@ sleeping bag, towel, computer
 - Chrome Extension [haudi]
 - Ruby driver [Christoph]
 - plugin mechanism for UDFs (in Jython?!) [jordi]
-- data heat maps [dobe]
+- crate distribution and deployment automation [dobe]
 
 ## Participants (add yourself)
 
