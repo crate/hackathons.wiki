@@ -4,6 +4,10 @@
 
 We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Austria](https://goo.gl/maps/RvSHh). 
 
+## What to bring with you
+
+sleeping bag, computer
+
 ## Topics (add your own!)
 
 - C# driver [maurice]
