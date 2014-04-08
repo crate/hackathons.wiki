@@ -17,6 +17,7 @@ sleeping bag, towel, computer
 - OSX GUI-Client for Crate [bogi]
 - Chrome Extension [haudi]
 - Ruby driver [Christoph]
+- plugin mechanism for UDFs (in Jython?!) [jordi]
 
 ## Participants (add yourself)
 
