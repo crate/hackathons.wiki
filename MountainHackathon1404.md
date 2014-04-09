@@ -2,6 +2,12 @@
 
 Twitter Hashtag [#MH1404](https://twitter.com/search?q=%23mh1404)
 
+## Infrastructure
+
+Local Git Repo Mirror:
+
+    git clone git://192.168.0.108/crate
+
 ## Time and Location
 
 We start on April 9th, 9:00 at [Leos Hütte 1, Loch 260, 6870 Schwarzenberg, Austria](https://goo.gl/maps/RvSHh). 
