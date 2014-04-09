@@ -23,15 +23,15 @@ sleeping bag, towel, computer
 - Crate Cluster with NUC, RaspberryPi, Beagleboard or such [Jodok]
 - Update crate in lovely-microblog [bogi]
 - OSX GUI-Client for Crate [bogi, christian bader]
-- Chrome Extension [haudi]
+- Chrome Extension [haudi, manfred]
 - Ruby driver [Christoph]
 - plugin mechanism for UDFs (in Jython?!) [jordi]
-- crate distribution and deployment automation [dobe]
-- benchmark and performance testing
+- crate distribution and deployment automation
+- benchmark and performance testing [dobe, basti]
 - hyperloglog aggregation http://en.wikipedia.org/wiki/HyperLogLog
 - minimize distribution size
 - django integration [matthias]
-- admin ui improvements [basti]
+- admin ui improvements [manfred]
 
 ## Participants (add yourself)
 
