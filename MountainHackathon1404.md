@@ -19,6 +19,8 @@ sleeping bag, towel, computer
 - Ruby driver [Christoph]
 - plugin mechanism for UDFs (in Jython?!) [jordi]
 - crate distribution and deployment automation [dobe]
+- benchmark and performance testing
+- hyperloglog aggregation http://en.wikipedia.org/wiki/HyperLogLog
 
 ## Participants (add yourself)
 
