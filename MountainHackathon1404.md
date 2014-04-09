@@ -30,7 +30,7 @@ sleeping bag, towel, computer
 - benchmark and performance testing [dobe, basti]
 - hyperloglog aggregation http://en.wikipedia.org/wiki/HyperLogLog
 - minimize distribution size
-- django integration [matthias]
+- django integration
 - admin ui improvements [manfred]
 
 ## Participants (add yourself)
