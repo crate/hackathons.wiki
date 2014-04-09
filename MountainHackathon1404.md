@@ -23,6 +23,7 @@ sleeping bag, towel, computer
 - crate distribution and deployment automation [dobe]
 - benchmark and performance testing
 - hyperloglog aggregation http://en.wikipedia.org/wiki/HyperLogLog
+- minimize distribution size
 
 ## Participants (add yourself)
 
