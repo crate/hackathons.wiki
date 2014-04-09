@@ -20,9 +20,9 @@ sleeping bag, towel, computer
 
 - C# driver [maurice]
 - Erlang client + Erlang IRC bot for search, history, stats, (web interface?) as PoC [Matthias]
-- Crate Cluster with RaspberryPi, Beagleboard or such [Jodok]
+- Crate Cluster with NUC, RaspberryPi, Beagleboard or such [Jodok]
 - Update crate in lovely-microblog [bogi]
-- OSX GUI-Client for Crate [bogi]
+- OSX GUI-Client for Crate [bogi, christian bader]
 - Chrome Extension [haudi]
 - Ruby driver [Christoph]
 - plugin mechanism for UDFs (in Jython?!) [jordi]
@@ -30,6 +30,8 @@ sleeping bag, towel, computer
 - benchmark and performance testing
 - hyperloglog aggregation http://en.wikipedia.org/wiki/HyperLogLog
 - minimize distribution size
+- django integration [matthias]
+- admin ui improvements [basti]
 
 ## Participants (add yourself)
 
