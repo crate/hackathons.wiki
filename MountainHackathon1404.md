@@ -32,6 +32,7 @@ sleeping bag, towel, computer
 - minimize distribution size
 - django integration
 - admin ui improvements [manfred]
+- [Node.js client / driver](https://github.com/megastef/node-crate) [igor], [stefan] 
 
 ## Participants (add yourself)
 
