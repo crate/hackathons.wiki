@@ -57,7 +57,7 @@ Nr | Name                 | github          | irc          | twitter         |  
 17 | Thomas Geiger        |                 |              |                 |                       |
 18 | Stefan Thies         |                 |              |                 |                       |
 19 | Igor                 |                 |              |                 | colleague of stefan   |
-
+20 | Kenan Salihbegovic   |xSOLID           |              |xSOLID           |                       |
 ## Travel
 
 Parking space is limited, please share a ride. We meet on Wednesday, 8:00 at the Crate Office (Hintere Achmühlerstraße 1) and drive up the mountain.
