@@ -5,10 +5,10 @@ This event revives a long tradition of legendary Austrian Alpine events where de
 Email: snowsprint@crate.io  
 SMS: Text Spanky at +14159632046  
 Mailing List: [https://groups.google.com/forum/#!forum/snowsprint ](https://groups.google.com/forum/#!forum/snowsprint)  
-IRC: irc://freenode.net #crate  
+IRC: [irc://freenode.net/#SnowSprint](irc://freenode.net/#SnowSprint)  
 Website: [https://crate.io/snowsprint/](https://crate.io/snowsprint/)  
 Twitter: @CrateIO  
-Hashtags: #snowsprint or #snowsprint2015 
+Hashtags: #SnowSprint or #SnowSprint2015 
 
 ##Time and Location:
 We start on Monday January 26th and end on Saturday January 31st at Leos Hütte, Dorf 145, 6952 Hittisau, Austria.
@@ -28,7 +28,7 @@ We start on Monday January 26th and end on Saturday January 31st at Leos Hütte,
 
 
 ##What to bring:
-* Computer & power supply. PUT YOUR NAME ON YOUR VALUABLE THINGS
+* Computer & power supply. PUT YOUR NAME ON YOUR VALUABLE THINGS!
 * Power converter (in necessary, Austria has type [F plugs](http://www.iec.ch/worldplugs/typeF.htm))
 * [Towel](http://hitchhikers.wikia.com/wiki/Towel) 
 * Warm clothes (including those for being in snow)
