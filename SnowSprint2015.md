@@ -3,7 +3,7 @@ This event revives a long tradition of legendary Austrian Alpine events where de
 
 ##Contact Information:
 Email: snowsprint@crate.io  
-SMS: Text Spanky at +14159632046
+SMS: Text Spanky at +14159632046  
 Mailing List: [https://groups.google.com/forum/#!forum/snowsprint ](https://groups.google.com/forum/#!forum/snowsprint)  
 IRC: irc://freenode.net #crate  
 Website: [https://crate.io/snowsprint/](https://crate.io/snowsprint/)  
