@@ -6,7 +6,7 @@ Email: snowsprint@crate.io
 Mailing List: [https://groups.google.com/forum/#!forum/snowsprint ](https://groups.google.com/forum/#!forum/snowsprint)  
 IRC: irc://freenode.net #crate  
 Website: [https://crate.io/snowsprint/](https://crate.io/snowsprint/)  
-Twitter: @CrateIO 
+Twitter: @CrateIO  
 Hashtags: #snowsprint or #snowsprint2015 
 
 ##Time and Location:
