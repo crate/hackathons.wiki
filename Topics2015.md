@@ -19,7 +19,9 @@ That said, here's the short list of topics we think would be good to work on at 
 - Build suite of Vagrant (Hashicorp) tools, esp Consul: http://consul.io
 - Crate + Flocker: [https://docs.clusterhq.com/en/latest/introduction.html](https://docs.clusterhq.com/en/latest/introduction.html)
 - GCE App to end up here: [https://cloud.google.com/solutions/](https://cloud.google.com/solutions/)
-- Loopback Crate connector: [http://loopback.io/](http://loopback.io/)
+- Loopback Crate connector: [http://loopback.io/](http://loopback.io/)  
+- Crate on [Ubuntu Snappy] (http://www.ubuntu.com/cloud/tools/snappy)  
+- Crate on [GiantSwarm] (http://docs.giantswarm.io/installation/whatisgiantswarm/)
 
 ## Other topics that were suggested
 These are some other topics that were suggested and could be worked on if time/participation allow:
