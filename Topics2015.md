@@ -11,10 +11,10 @@ That said, here's the short list of topics we think would be good to work on at 
 ## Topics that we suggest
 - Improving Crate’s programming interfaces (Python, Go, Ruby, etc.)
 - Benchmarking Crate’s performance, try to get most IOPS
-- Docker, Weave, Mesos, or other/better container support
+- Docker, Weave, Mesos, or other/better container networking/discovery/storage support
 - AWS: Simplify (script) install process
 - Make Crate be truly "elastic" with EC2 [http://aws.amazon.com/ec2/instance-types/](http://aws.amazon.com/ec2/instance-types/) and [http://aws.amazon.com/ec2/purchasing-options/](http://aws.amazon.com/ec2/purchasing-options/)
-- Improving documentation & creating tutorials
+- Improving documentation & creating better tutorials
 - Integrating [ThingM Blink](http://blink1.thingm.com/) with Crate status
 - Build suite of Vagrant (Hashicorp) tools, esp Consul: http://consul.io
 - Crate + Flocker: [https://docs.clusterhq.com/en/latest/introduction.html](https://docs.clusterhq.com/en/latest/introduction.html)
