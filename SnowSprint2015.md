@@ -1,4 +1,4 @@
-# Welcome to SnowSprint 2015
+# Welcome to SnowSprint 2015!
 This event revives a long tradition of legendary Austrian Alpine events where developers from all over the world gather in a beautiful mountain setting for a one-of-a-kind hackathon.
 
 ##Contact Information:
@@ -6,10 +6,11 @@ Email: snowsprint@crate.io
 Mailing List: [https://groups.google.com/forum/#!forum/snowsprint ](https://groups.google.com/forum/#!forum/snowsprint)  
 IRC: irc://freenode.net #crate  
 Website: [https://crate.io/snowsprint/](https://crate.io/snowsprint/)  
-Twitter: #snowsprint2015 or @crate.io
+Twitter: @CrateIO 
+Hashtags: #snowsprint or #snowsprint2015 
 
 ##Time and Location:
-We start on January 26th and end on January 31st at Leos Hütte, Dorf 145, 6952 Hittisau, Austria.
+We start on Monday January 26th and end on Saturday January 31st at Leos Hütte, Dorf 145, 6952 Hittisau, Austria.
 
 ##Topics:
 - Improving Crate’s programming interfaces (Python, Go, Ruby, etc.)
