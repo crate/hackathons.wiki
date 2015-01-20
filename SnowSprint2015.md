@@ -26,9 +26,10 @@ We start on January 26th and end on January 31st at Leos Hütte, Dorf 145, 6952 
 
 
 ##What to bring:
-* Computer
+* Computer & power supply. PUT YOUR NAME ON YOUR VALUABLE THINGS
 * Power converter (in necessary, Austria has type [F plugs](http://www.iec.ch/worldplugs/typeF.htm))
-* Towel
+* Towel 
 * Warm clothes (including those for being in snow)
+* Extra socks in case they get wet
 * Bring your [hölzlar](https://www.google.com/search?q=h%C3%B6lzlar&es_sm=91&biw=1280&bih=669&source=lnms&tbm=isch&sa=X&ei=Wpu5VN7ELNe4ogSAt4HgAw&ved=0CAkQ_AUoAg) if you have them!
-* Bring your ugliest ugly sweater, pajamas, hat or other piece of clothing (there just might be a prize in it for the ugliest)
+* Bring your favorite pajamas! (there just might be a prize involved)
