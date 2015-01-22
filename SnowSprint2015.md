@@ -17,10 +17,16 @@ We start on Monday January 26th and end on Saturday January 31st at Leos Hütte,
 Take a look at the [Topics Page](Topics2015) to see what we plan to work on during this event.
 
 ##What to bring:
-* Computer & power supply. PUT YOUR NAME ON YOUR VALUABLE THINGS!
+**PUT YOUR NAME ON YOUR VALUABLE THINGS!**
+
+* Computer & power supply
 * Power converter (in necessary, Austria has type [F plugs](http://www.iec.ch/worldplugs/typeF.htm))
 * [Towel](http://hitchhikers.wikia.com/wiki/Towel) 
 * Warm clothes (including those for being in snow)
+  * gloves
+  * proper, watertight shoes
 * Extra socks in case they get wet
+* Comfy cloths for inside
 * Bring your [hölzlar](https://www.google.com/search?q=h%C3%B6lzlar&es_sm=91&biw=1280&bih=669&source=lnms&tbm=isch&sa=X&ei=Wpu5VN7ELNe4ogSAt4HgAw&ved=0CAkQ_AUoAg) if you have them!
 * Bring your favorite pajamas! (there just might be a prize involved)
+* music/headphones
