@@ -44,7 +44,7 @@ We have some exciting fun outdoor activities planned...[check out the schedule!]
 *The sauna is open from 16:00 to 23:00, follow the instruction taped to the sauna please
 
 ##Special achievements - excellence awards
-For some really outstanding performances next achievements shall be awarded
+For some really outstanding things achievements shall be awarded, this is the list of achievements, you can figure out what they mean :)
 
 * We have liftoff
 * Make it pretty 
