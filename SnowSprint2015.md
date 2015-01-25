@@ -33,3 +33,15 @@ We have some exciting fun outdoor activities planned...[check out the schedule!]
 * Bring your [hölzlar](https://www.google.com/search?q=h%C3%B6lzlar&es_sm=91&biw=1280&bih=669&source=lnms&tbm=isch&sa=X&ei=Wpu5VN7ELNe4ogSAt4HgAw&ved=0CAkQ_AUoAg) if you have them!
 * Bring your favorite pajamas! (there just might be a prize involved)
 * music/headphones
+
+##Special achievements - excellence awards
+For some really outstanding performances next achievements shall be awarded
+
+* We have liftoff
+* Make it pretty 
+* Mountain expert 
+* Chai master 
+* Twitter celebrity
+* McGyver
+* Power me up
+* Huggybear
