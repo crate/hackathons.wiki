@@ -54,3 +54,6 @@ For some really outstanding things achievements shall be awarded, this is the li
 * McGyver
 * Power me up
 * Huggybear
+
+##Code of Conduct
+Crate.IO is dedicated to providing a respectful, harassment-free community for everyone. The full code of conduct is available [here](Code-of-Conduct). 
