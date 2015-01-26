@@ -36,12 +36,12 @@ We have some exciting fun outdoor activities planned...[check out the schedule!]
 
 ##Some basic rules for Leos hut, to make Leo happy
 
-*First person to wake up has to make coffee in the morning
-*Please take your shoes off in the hut - no shoe area
-*Womens and mens showers are seperate
-*After you shower, leave the door open
-*Please turn off the lights at night
-*The sauna is open from 16:00 to 23:00, follow the instruction taped to the sauna please
+*First person to wake up has to make coffee in the morning  
+*Please take your shoes off in the hut - no shoe area  
+*Womens and mens showers are separate  
+*After you shower, leave the door open  
+*Please turn off the lights at night  
+*The sauna is open from 16:00 to 23:00, follow the instruction taped to the sauna please  
 
 ##Special achievements - excellence awards
 For some really outstanding things achievements shall be awarded, this is the list of achievements, you can figure out what they mean :)
