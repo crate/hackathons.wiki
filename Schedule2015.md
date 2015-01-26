@@ -4,9 +4,8 @@ Here is a rough overview of what we've planned for the week of SnowSprint.  Of c
 **Monday:**
 * Arrivals
 * Snacks and lunch
-* Introductions
-* Sprint topics overview & planning
-* Dinner
+* 14:00 Introductions, Sprint topics overview & planning
+* 19:00 Dinner
 
 **Tuesday:**
 * Sprinting
