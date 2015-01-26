@@ -9,7 +9,7 @@ And assign the ones who work on specific task, so they won't get done twice :)
 
 * CREATE TABLE IF NOT EXISTS / DROP TABLE IF EXISTS
 * pow scalar function, some other mathematical scalar function (maybe from apache.comons.math)
-* CURRENT_TIMESTAMP and friends
+* CURRENT_TIMESTAMP and friends (Florian Wallner)
 * NULLIF / CASE and COALESCE expressions/scalar function (returning the first non-null argument searching from left to right)
 * i could think of some additional aggregation functions (maybe some statistically relevant stuff)
 * date_format scalar function
