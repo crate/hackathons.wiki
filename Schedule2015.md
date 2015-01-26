@@ -12,7 +12,7 @@ Here is a rough overview of what we've planned for the week of SnowSprint.  Of c
 * Sprinting
 * Outdoor walk to Loipenstüble for dinner
 - Wear outdoor shoes
-- 45m walk through the forest with flashlights
+- 45m walk through the forest with torches
 
 **Wednesday:**
 * Sprinting
