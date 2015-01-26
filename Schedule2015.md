@@ -4,25 +4,26 @@ Here is a rough overview of what we've planned for the week of SnowSprint.  Of c
 **Monday:**
 * Arrivals
 * Snacks and lunch
-* 14:00 Introductions, Sprint topics overview & planning
+* 13:00 Introductions, Sprint topics overview & planning
 * 19:00 Dinner
 
 **Tuesday:**
 * Sprinting
-* Outdoor walk to Loipenstüble for dinner
-- Wear outdoor shoes
+* 17:30 Outdoor walk to Loipenstüble for dinner
+- Wear outdoor shoes and dress warmly
 - 45m walk through the forest with torches
 
 **Wednesday:**
 * Sprinting
-* Sprint check-in after lunch
+* 13:00 Sprint check-in
+* Sprinting
 
 **Thursday:**
 * Sprinting
-* "Nageln" competition after dinner
+* 20:00 "Nageln" competition after dinner
 
 **Friday:**
-* Sprint reporting/wrap-up in the morning
+* 10:00 Sprint reporting/wrap-up in the morning
 * Skiing day at [Hoch Häderich](http://www.alpenarena.com/)
 * Dinner and fun at [Alpe Moos](http://www.pferdeschlittenfahrt.at/)
 * More party at Leo's Hutte
