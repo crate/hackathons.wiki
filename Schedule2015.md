@@ -9,13 +9,12 @@ Here is a rough overview of what we've planned for the week of SnowSprint.  Of c
 
 **Tuesday:**
 * Sprinting
+* 16:00 - 17:00 Sprint check-in
 * 17:30 Outdoor walk to Loipenstüble for dinner
 - Wear outdoor shoes and dress warmly
 - 45m walk through the forest with torches
 
 **Wednesday:**
-* Sprinting
-* 13:00 Sprint check-in
 * Sprinting
 
 **Thursday:**
