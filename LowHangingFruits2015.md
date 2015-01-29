@@ -11,7 +11,8 @@ And assign the ones who work on specific task, so they won't get done twice :)
 * ```[ ]``` pow scalar function, some other mathematical scalar function (maybe from apache.comons.math)
 * ```[x]``` CURRENT_TIMESTAMP (Florian Wallner)
 * ```[ ]``` NULLIF / CASE and COALESCE expressions/scalar function (returning the first non-null argument searching from left to right)
-* ```[ ]``` statistically relevant aggregation functions (percentiles, median, variance, kurtosis, skewness, ...) (Matthias)
+* ```[x]``` statistic aggregation functions (variance, stddev, geometric mean) (Matthias)
+* ```[ ]``` more statistical aggregations (percentiles, median, kurtosis, skewness)
 * ```[ ]``` date_format scalar function
 * ```[ ]``` BETWEEN / NOT BETWEEN operators
 * ```[ ]``` adapt elasticsearch Cubernetes discovery plugin for GCE
