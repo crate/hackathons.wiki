@@ -18,7 +18,7 @@ We start on Sunday January 25th and end on Friday January 29th at Leos Hütte, D
 Take a look at the [Topics Page](2016-Topics) to see what we plan to work on during this event.
 
 ##Sprint Schedule:
-We have some exciting fun outdoor activities planned...[check out the schedule!](Schedule2016)
+We have some exciting fun outdoor activities planned...[check out the schedule!](2016-Schedule)
 
 ##What to bring:
 **PUT YOUR NAME ON YOUR VALUABLE THINGS!**
