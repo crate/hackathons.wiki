@@ -15,7 +15,7 @@ Hashtags: #SnowSprint or #SnowSprint2016
 We start on Sunday January 25th and end on Friday January 29th at Leos Hütte, Dorf 145, 6952 Hittisau, Austria.
 
 ##Topics:
-Take a look at the [Topics Page](Topics2016) to see what we plan to work on during this event.
+Take a look at the [Topics Page](2016-Topics) to see what we plan to work on during this event.
 
 ##Sprint Schedule:
 We have some exciting fun outdoor activities planned...[check out the schedule!](Schedule2016)
