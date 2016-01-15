@@ -4,7 +4,7 @@ The roots of our team go back to the times when we were part of the Plone commun
 
 ![Frau Holle](https://raw.githubusercontent.com/crate/hackathons/master/1404_mountain-hackathon/0_cover.png)
 
-## [SnowSprint Hackathon, Jan 25-29, 2015](2016-SnowSprint)
+## [SnowSprint Hackathon, Jan 25-29, 2016](2016-SnowSprint)
 
 ## [SnowSprint Hackathon, Jan 26-31, 2015](2015-SnowSprint)
 
