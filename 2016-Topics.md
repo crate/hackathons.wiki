@@ -13,5 +13,5 @@
 - Implement crate.io dialect for [jooq](http://www.jooq.org/), create jooq-crate sample blog app, etc.
 - S3 API Plugin (Bogi)
 - Finish Etherpad (Bogi)
-- Crate support for [limesurvey](https://www.limesurvey.org/en/) (Bogi)
+- Crate support for [LimeSurvey](https://www.limesurvey.org/en/) (Bogi)
 - SQLPad as crate Plugin (Bogi)
