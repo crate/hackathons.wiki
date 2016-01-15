@@ -4,8 +4,10 @@ The roots of our team go back to the times when we were part of the Plone commun
 
 ![Frau Holle](https://raw.githubusercontent.com/crate/hackathons/master/1404_mountain-hackathon/0_cover.png)
 
-## [SnowSprint Hackathon, Jan 26-31, 2015](SnowSprint2015)
+## [SnowSprint Hackathon, Jan 25-29, 2015](2016-SnowSprint)
 
-## [Mountain Hackathon, April 9-11, 2014](MountainHackathon1404)
+## [SnowSprint Hackathon, Jan 26-31, 2015](2015-SnowSprint)
 
-The first Crate Hackathon will be hosted at Leo's Hütte in Schwarzenberg, Austria. Check out the [Mountain Hackathon 2014](MountainHackathon1404) for more details
+## [Mountain Hackathon, April 9-11, 2014](2014-MountainHackathon)
+
+The first Crate Hackathon will be hosted at Leo's Hütte in Schwarzenberg, Austria. Check out the [Mountain Hackathon 2014](2014-MountainHackathon) for more details
