@@ -16,3 +16,4 @@
 - Crate support for [LimeSurvey](https://www.limesurvey.org/en/) (Bogi)
 - SQLPad as crate Plugin (Bogi)
 - Something cool with [GovData](https://www.govdata.de/) (Bogi)
+- Crate support for [AirPal](https://github.com/airbnb/airpal)
