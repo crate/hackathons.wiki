@@ -10,4 +10,4 @@
 - Chrome Extension (Chris W)
 - iOS / Android Adapters
 - Improve Github Demo
-- Implement crate.io dialect for [jooq](http://www.jooq.org/), add jooq-crate sample app, etc.
+- Implement crate.io dialect for [jooq](http://www.jooq.org/), create jooq-crate sample blog app, etc.
