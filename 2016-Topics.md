@@ -13,4 +13,4 @@
 - Implement crate.io dialect for [jooq](http://www.jooq.org/), create jooq-crate sample blog app, etc.
 - S3 API Plugin (Bogi)
 - Finish Etherpad (Bogi)
-- SQLPad as crate Plugin
+- SQLPad as crate Plugin (Bogi)
