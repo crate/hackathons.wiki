@@ -7,7 +7,7 @@ SMS: Text Jodok at +43 664 9636963
 Mailing List: [https://groups.google.com/forum/#!forum/snowsprint ](https://groups.google.com/forum/#!forum/snowsprint)  
 Website: [https://crate.io/snowsprint/](https://crate.io/snowsprint/)  
 Twitter: @CrateIO  
-HipChat: https://www.hipchat.com/g7Pc2CYwi
+HipChat: https://www.hipchat.com/g7Pc2CYwi  
 Hashtags: #SnowSprint or #SnowSprint2016
  
 
