@@ -9,3 +9,4 @@
 - Data Grip Plugin
 - Chrome Extension (Chris W)
 - iOS / Android Adapters
+- Improve Github Demo
