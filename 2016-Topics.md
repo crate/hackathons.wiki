@@ -17,3 +17,4 @@
 - SQLPad as crate Plugin (Bogi)
 - Something cool with [GovData](https://www.govdata.de/) (Bogi)
 - Crate support for [AirPal](https://github.com/airbnb/airpal) (Bogi)
+- Update prompt-toolkit in crash to benefit from improvements [e.g. paste performance](https://github.com/jonathanslenders/python-prompt-toolkit/blob/master/CHANGELOG#L32)
