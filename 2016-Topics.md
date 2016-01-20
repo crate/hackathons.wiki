@@ -20,4 +20,4 @@
 - Update prompt-toolkit in crash to benefit from improvements [e.g. paste performance](https://github.com/jonathanslenders/python-prompt-toolkit/blob/master/CHANGELOG#L32)
 - Run an OpenStreetMap server on Crate (Claus)
 - C bindings (Adrian)
-- Improve bulk insert performance (Replicate bulk operations)
+- Improve bulk insert performance when replicas are configured (Replicate bulk operations)
