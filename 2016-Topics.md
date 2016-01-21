@@ -21,3 +21,4 @@
 - Run an OpenStreetMap server on Crate (Claus)
 - C bindings (Adrian)
 - Improve bulk insert performance when replicas are configured (Replicate bulk operations)
+- QA tests using vagrant for RPM / deb / ubuntu packages
