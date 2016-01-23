@@ -1,21 +1,35 @@
-##Tentative Schedule
-Here is a rough overview of what we've planned for the week of SnowSprint.  Of course there will be plenty of time for hacking, but we also want to make sure that you get to enjoy the mountains and the outdoors.
+Will change dynamically.
 
-**Sunday:**
-* Arrivals
-* Snacks and lunch
-* 13:00 Introductions, Sprint topics overview & planning
+## 24.1.2016
+* 14:00 Start at the Crate.IO Office in Dornbirn
+* Arrival
+* Setup
+* Leberkäs-Snack
 * 19:00 Dinner
+* Welcome to the Snowsprint
 
-**Monday:**
-* Sprinting
+## 25.1.2016
+* 10:00 Morning Roll Call
+* 13:00 Team lunch
+* 17:00 Loipenstüble Kässpätzle
+* Inbetween Daily Recap
 
-**Tuesday:**
-* Sprinting
+## 26.1.2016
+* 10:00 Morning Roll Call
+* 13:00 Team Lunch
+* 19:00 Dinner
+* ~20:30 Daily Recap
 
-**Wednesday:**
-* Sprinting
+## 27.1.2016
+* 09:00 Off Skiing
+* 16:00 Fuchsalm
+* ~18:00 Daily Recap
 
-**Friday:**
-* Packing and departures
-* Do not plan on hacking today, it's just too crazy
+## 28.1.2016
+* 10:00 Morning Roll Call
+* 13:00 Team Lunch
+* 18:00 Closing Evening
+
+## 29.1.2016
+* 09:00 Morning Roll Call
+* 11:00 Take off
