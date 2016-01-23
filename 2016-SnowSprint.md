@@ -49,3 +49,6 @@ Crate.IO is dedicated to providing a respectful, harassment-free community for e
 
 ##Media
 https://www.dropbox.com/sh/z82lrx803stgjy6/AAAwLSWluvqP7PnB4Eg_FLR3a?dl=0
+
+##Hipchat
+https://www.hipchat.com/gvBKpQa5S
