@@ -1,8 +1,8 @@
 Will change dynamically.
 
 ## 24.1.2016
-* 14:00 Start at the Crate.IO Office in Dornbirn
-* Arrival
+* 14:00 Meeting point at the Crate.IO Office in Dornbirn
+* ~15:00 Arrival
 * Setup
 * Leberkäs-Snack
 * 19:00 Dinner
