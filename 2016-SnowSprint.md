@@ -48,7 +48,7 @@ We have some exciting fun outdoor activities planned...[check out the schedule!]
 Crate.IO is dedicated to providing a respectful, harassment-free community for everyone. The full code of conduct is available [here](Code-of-Conduct). 
 
 ##Media
-https://www.dropbox.com/sh/z82lrx803stgjy6/AAAwLSWluvqP7PnB4Eg_FLR3a?dl=0
+http://cr8.is/1PuCkdw
 
 ##Hipchat
 http://cr8.is/snowsprint-hipchat
