@@ -10,7 +10,7 @@
 - Chrome Extension (Chris W)
 - iOS / Android Adapters
 - Improve Github Demo
-- Implement crate.io dialect for [jooq](http://www.jooq.org/), create jooq-crate sample blog app, etc.
+- Implement crate.io dialect for [jooq](http://www.jooq.org/), create jooq-crate sample blog app, etc.(Ruslan)
 - S3 API Plugin (Bogi)
 - Finish Etherpad (Bogi)
 - Crate support for [LimeSurvey](https://www.limesurvey.org/en/) (Bogi)
