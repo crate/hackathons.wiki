@@ -23,4 +23,4 @@
 - Improve bulk insert performance when replicas are configured (Replicate bulk operations)
 - QA tests using vagrant for RPM / deb / ubuntu packages
 - Use [Jekyll frontmatter](http://jekyllrb.com/docs/frontmatter/) for Crate.IO blog
-- benchmarks - check out jmeter (yes again) or alternatives
+- benchmarks - check out jmeter (yes again) or alternatives (dobe)
